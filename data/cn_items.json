@@ -1,0 +1,1649 @@
+{
+ "items": {
+  "Component_Fiber": {
+   "cn": "纤维",
+   "py": "xianwei",
+   "desc": "精心采集的植物纤维。可加工成线、布或绳索。"
+  },
+  "Component_Wood": {
+   "cn": "木材",
+   "py": "mucai",
+   "desc": "曾是树木的一部分，可用于制作或当燃料。"
+  },
+  "Component_Coal": {
+   "cn": "煤炭",
+   "py": "meitan",
+   "desc": "常见于大型岩石地貌附近。"
+  },
+  "Component_Stone": {
+   "cn": "石头",
+   "py": "shitou",
+   "desc": "就是一块石头。"
+  },
+  "Component_Brimstone": {
+   "cn": "硫磺",
+   "py": "liuhuang",
+   "desc": "熔炉中将铁炼成钢所需的反应物。"
+  },
+  "Component_IronOre": {
+   "cn": "铁矿石",
+   "py": "tiekuangshi",
+   "desc": "可在熔炉中精炼成铁锭。"
+  },
+  "Component_IronIngot": {
+   "cn": "铁锭",
+   "py": "tieding",
+   "desc": "制作材料，与硫磺在熔炉中结合可炼成钢。"
+  },
+  "Usable_RawMeat": {
+   "cn": "生肉",
+   "py": "shengrou",
+   "desc": "高品质的肉，可在火上烤熟。"
+  },
+  "Usable_WildSteak": {
+   "cn": "荒野牛排",
+   "py": "huangyeniupai",
+   "desc": "15分钟内 +80 最大生命、+2.5 生命回复。"
+  },
+  "Component_RedFlowers": {
+   "cn": "红花",
+   "py": "honghua",
+   "desc": "炼金材料。"
+  },
+  "Component_BlueFlowers": {
+   "cn": "蓝花",
+   "py": "lanhua",
+   "desc": "炼金材料。"
+  },
+  "Component_Cloth": {
+   "cn": "布料",
+   "py": "buliao",
+   "desc": "纤维编织而成的布，制作时常用。"
+  },
+  "Tool_StoneHatchet": {
+   "cn": "石斧",
+   "py": "shifu",
+   "desc": "用来伐木的锋利石斧。"
+  },
+  "Tool_StonePickaxe": {
+   "cn": "石镐",
+   "py": "shigao",
+   "desc": "开采石料、燧石与矿石的大型石镐。"
+  },
+  "Tool_SteelAxe": {
+   "cn": "钢斧",
+   "py": "gangfu",
+   "desc": "锋利的金属斧，伐木利器。"
+  },
+  "Tool_SteelPickaxe": {
+   "cn": "钢镐",
+   "py": "ganggao",
+   "desc": "开采矿石的大型钢镐。"
+  },
+  "Weapon_SteelSword": {
+   "cn": "钢剑",
+   "py": "gangjian",
+   "desc": "坚固的钢制长剑，注意保养。"
+  },
+  "Weapon_BlackSteelSword": {
+   "cn": "黑钢剑",
+   "py": "heigangjian",
+   "desc": "黑钢锻造的利剑，挨上的人可不好受。"
+  },
+  "Resource_Coins": {
+   "cn": "金币",
+   "py": "jinbi",
+   "desc": "黄金。它可以打开几乎所有门。"
+  },
+  "Component_LockPick": {
+   "cn": "开锁器",
+   "py": "kaisuoqi",
+   "desc": "用于撬开各种锁具。"
+  },
+  "Building_BuildingPlan": {
+   "cn": "建筑图纸",
+   "py": "jianzhutuzhi",
+   "desc": "用于建造木枝结构的图纸。"
+  },
+  "Weapon_WoodenSpear": {
+   "cn": "木矛",
+   "py": "mumao",
+   "desc": "简易的木制近战武器。"
+  },
+  "Equipment_ClothPanties": {
+   "cn": "破烂缠腰布",
+   "py": "polanchanyaobu",
+   "desc": "遮挡私处，略御风寒。"
+  },
+  "Equipment_ClothTop": {
+   "cn": "破烂上衣",
+   "py": "polanshangyi",
+   "desc": "勉强维持体面。"
+  },
+  "Equipment_NomadsChest": {
+   "cn": "游民上衣",
+   "py": "youminshangyi",
+   "desc": "游荡者与拾荒者的惯用装束：轻便、实用。"
+  },
+  "Equipment_NomadsBoots": {
+   "cn": "游民靴",
+   "py": "youminxue",
+   "desc": "游荡者与拾荒者的惯用装束：轻便、实用。"
+  },
+  "Equipment_NomadsGloves": {
+   "cn": "游民手套",
+   "py": "youminshoutao",
+   "desc": "游荡者与拾荒者的惯用装束：轻便、实用。"
+  },
+  "Equipment_GuardsChest": {
+   "cn": "卫兵胸甲",
+   "py": "weibingxiongjia",
+   "desc": "皮衬铜甲，商队护卫的信赖之选。"
+  },
+  "Equipment_GuardsBoots": {
+   "cn": "卫兵战靴",
+   "py": "weibingzhanxue",
+   "desc": "皮衬铜甲战靴。"
+  },
+  "Equipment_GuardsGloves": {
+   "cn": "卫兵手甲",
+   "py": "weibingshoujia",
+   "desc": "皮衬铜甲护手。"
+  },
+  "Equipment_NomadsLegs": {
+   "cn": "游民短裙",
+   "py": "youminduanqun",
+   "desc": "游荡者与拾荒者的惯用装束：轻便、实用。"
+  },
+  "Equipment_GuardsLegs": {
+   "cn": "卫兵绑腿",
+   "py": "weibingbangtui",
+   "desc": "皮衬铜甲护腿，结实耐用。"
+  },
+  "Equipment_WardensChest": {
+   "cn": "守望者胸甲",
+   "py": "shouwangzhexiongjia",
+   "desc": "钢锻硫淬，边陲执法者的制式甲。"
+  },
+  "Equipment_WardensLegs": {
+   "cn": "守望者腰甲",
+   "py": "shouwangzheyaojia",
+   "desc": "钢锻硫淬的护腰甲。"
+  },
+  "Equipment_WardensGloves": {
+   "cn": "守望者手甲",
+   "py": "shouwangzheshoujia",
+   "desc": "钢锻硫淬的护手。"
+  },
+  "Equipment_WardensBoots": {
+   "cn": "守望者战靴",
+   "py": "shouwangzhezhanxue",
+   "desc": "钢锻硫淬的战靴。"
+  },
+  "Equipment_VanguardsChest": {
+   "cn": "先锋胸甲",
+   "py": "xianfengxiongjia",
+   "desc": "深炉重锻的黑钢甲，战争之印。"
+  },
+  "Equipment_VanguardsBoots": {
+   "cn": "先锋战靴",
+   "py": "xianfengzhanxue",
+   "desc": "黑钢锻造的战靴。"
+  },
+  "Equipment_VanguardsGloves": {
+   "cn": "先锋手甲",
+   "py": "xianfengshoujia",
+   "desc": "黑钢锻造的护手。"
+  },
+  "Equipment_VanguardsLegs": {
+   "cn": "先锋战裙",
+   "py": "xianfengzhanqun",
+   "desc": "黑钢锻造的护身战裙。"
+  },
+  "Equipment_ClothGloves": {
+   "cn": "破烂手套",
+   "py": "polanshoutao",
+   "desc": "能让小臂稍微暖一点。"
+  },
+  "Equipment_ClothBoots": {
+   "cn": "破烂靴子",
+   "py": "polanxuezi",
+   "desc": "只能护住腿的一小截。"
+  },
+  "RepairKit_Light": {
+   "cn": "简易修理套件",
+   "py": "jianyixiulitaojian",
+   "desc": "用来修复你珍贵的装备。"
+  },
+  "Component_AnimalHide": {
+   "cn": "兽皮",
+   "py": "shoupi",
+   "desc": "从倒霉动物身上剥下的皮，可在制革厂加工。"
+  },
+  "Component_BlackSteelIngot": {
+   "cn": "黑钢锭",
+   "py": "heigangding",
+   "desc": "钢锭与深铁矿在熔炉中合成的顶级材料。"
+  },
+  "Component_Dragonscales": {
+   "cn": "龙鳞",
+   "py": "longlin",
+   "desc": "可在制革厂加工成龙皮。"
+  },
+  "Weapon_SteelGreatsword": {
+   "cn": "钢制巨剑",
+   "py": "gangzhijujian",
+   "desc": "势大力沉的重型挥砍。"
+  },
+  "Weapon_BlackSteelGreatsword": {
+   "cn": "黑钢巨剑",
+   "py": "heigangjujian",
+   "desc": "势大力沉的黑钢重砍。"
+  },
+  "Weapon_BronzeSword": {
+   "cn": "青铜剑",
+   "py": "qingtongjian",
+   "desc": "结实耐用的青铜剑。"
+  },
+  "Component_YellowFlower": {
+   "cn": "黄花",
+   "py": "huanghua",
+   "desc": "炼金材料。"
+  },
+  "Weapon_RoyalBlade": {
+   "cn": "王之刃",
+   "py": "wangzhiren",
+   "desc": "帝王之刃，亦是王朝陨落的先兆。"
+  },
+  "Weapon_Punisher": {
+   "cn": "惩戒者",
+   "py": "chengjiezhe",
+   "desc": "为战争而铸，渴望痛苦。"
+  },
+  "Weapon_RuneBlade": {
+   "cn": "符文之刃",
+   "py": "fuwenzhiren",
+   "desc": "每道符文皆是一段宿命，以血为终。"
+  },
+  "Component_WerebearBaby": {
+   "cn": "熊人宝宝",
+   "py": "xiongrenbaobao",
+   "desc": "你与熊人成功交配的结晶。"
+  },
+  "Component_Trollbaby": {
+   "cn": "巨魔宝宝",
+   "py": "jumobaobao",
+   "desc": "你与巨魔成功交配的结晶。"
+  },
+  "Component_Ogrebaby": {
+   "cn": "食人魔宝宝",
+   "py": "shirenmobaobao",
+   "desc": "你与食人魔成功交配的结晶。"
+  },
+  "Component_WerewolfBaby": {
+   "cn": "狼人宝宝",
+   "py": "langrenbaobao",
+   "desc": "你与狼人成功交配的结晶。"
+  },
+  "Component_HumanBaby": {
+   "cn": "人类宝宝",
+   "py": "renleibaobao",
+   "desc": "人类孕育的宝宝。"
+  },
+  "Component_DrakeBaby": {
+   "cn": "翼龙宝宝",
+   "py": "yilongbaobao",
+   "desc": "生来不凡的小翼龙。"
+  },
+  "Equipment_MagicEarring": {
+   "cn": "引路之光",
+   "py": "yinluzhiguang",
+   "desc": "在黑暗中为你照亮前路的耳环。"
+  },
+  "Usable_RegretPotion": {
+   "cn": "悔恨药水",
+   "py": "huihenyaoshui",
+   "desc": "喝了它，忘掉不该发生的事。"
+  },
+  "Building_Farming_Seeds_YellowFlower": {
+   "cn": "黄花种子",
+   "py": "huanghuazhongzi",
+   "desc": "种下后长出黄色花朵。"
+  },
+  "Building_Farming_Seeds_BlueFlower": {
+   "cn": "蓝花种子",
+   "py": "lanhuazhongzi",
+   "desc": "种下后长出蓝色花朵。"
+  },
+  "Building_Farming_Seeds_RedFlower": {
+   "cn": "红花种子",
+   "py": "honghuazhongzi",
+   "desc": "种下后长出红色花朵。"
+  },
+  "Building_Farming_Seeds_Fibre": {
+   "cn": "纤维草种子",
+   "py": "xianweicaozhongzi",
+   "desc": "种下后长出纤维植物。"
+  },
+  "Component_Mushroom": {
+   "cn": "蘑菇",
+   "py": "mogu",
+   "desc": "森林里采到的普通蘑菇。"
+  },
+  "Component_StarterKey": {
+   "cn": "陈旧钥匙",
+   "py": "chenjiuyaoshi",
+   "desc": "一把年代久远的钥匙。"
+  },
+  "Component_Copper": {
+   "cn": "铜块",
+   "py": "tongkuai",
+   "desc": "天然铜块，可熔炼成青铜。"
+  },
+  "Weapon_SteelSpear": {
+   "cn": "钢矛",
+   "py": "gangmao",
+   "desc": "钢制长矛，攻守兼备。"
+  },
+  "Weapon_BlackSteelSpear": {
+   "cn": "黑钢矛",
+   "py": "heigangmao",
+   "desc": "黑钢锻造的长矛。"
+  },
+  "Component_SteelIgnot": {
+   "cn": "钢锭",
+   "py": "gangding",
+   "desc": "坚固的金属锭，用于打造高级装备。"
+  },
+  "Component_CopperIgnot": {
+   "cn": "青铜锭",
+   "py": "qingtongding",
+   "desc": "青铜合金锭，用来打造青铜装备。"
+  },
+  "Component_WereboarBaby": {
+   "cn": "野猪人宝宝",
+   "py": "yezhurenbaobao",
+   "desc": "你与野猪人成功交配的结晶。"
+  },
+  "Component_MinotaurBaby": {
+   "cn": "牛头人宝宝",
+   "py": "niutourenbaobao",
+   "desc": "你与牛头人成功交配的结晶。"
+  },
+  "Component_NightmareBaby": {
+   "cn": "梦魇幼体",
+   "py": "mengyanyouti",
+   "desc": "诞下的梦魇之子。"
+  },
+  "Component_ReaperBaby": {
+   "cn": "收割者幼体",
+   "py": "shougezheyouti",
+   "desc": "诞下的收割者之子。"
+  },
+  "Component_WeregoatBaby": {
+   "cn": "萨提尔宝宝",
+   "py": "satierbaobao",
+   "desc": "你与萨提尔成功交配的结晶。"
+  },
+  "Component_DragonBaby": {
+   "cn": "龙宝宝",
+   "py": "longbaobao",
+   "desc": "幼小的龙裔。"
+  },
+  "Component_ArchdemonBaby": {
+   "cn": "大恶魔幼体",
+   "py": "daemoyouti",
+   "desc": "诞下的大恶魔之子。"
+  },
+  "Weapon_BronzeSpear": {
+   "cn": "青铜矛",
+   "py": "qingtongmao",
+   "desc": "青铜打造的长矛。"
+  },
+  "Component_BronzeNail": {
+   "cn": "青铜钉",
+   "py": "qingtongding",
+   "desc": "用于建造与修补的青铜钉子。"
+  },
+  "Usable_RawCarrot": {
+   "cn": "生胡萝卜",
+   "py": "shenghuluobo",
+   "desc": "脆生生的胡萝卜。"
+  },
+  "Usable_SpoiledFood": {
+   "cn": "变质食物",
+   "py": "bianzhishiwu",
+   "desc": "坏掉了……但有总比没有强。"
+  },
+  "Usable_CarrotStew": {
+   "cn": "胡萝卜炖汤",
+   "py": "huluoboduntang",
+   "desc": "暖身的家常炖汤。"
+  },
+  "Usable_InsectPie": {
+   "cn": "虫肉派",
+   "py": "chongroupai",
+   "desc": "虫肉的蛋白质全在馅里。"
+  },
+  "Usable_CactusCake": {
+   "cn": "仙人掌蛋糕",
+   "py": "xianrenzhangdangao",
+   "desc": "清爽甘甜的沙漠甜点。"
+  },
+  "Usable_Wheat": {
+   "cn": "小麦",
+   "py": "xiaomai",
+   "desc": "金黄的麦穗。"
+  },
+  "Building_Farming_Seeds_Carrot": {
+   "cn": "胡萝卜种子",
+   "py": "huluobozhongzi",
+   "desc": "种下后长出胡萝卜。"
+  },
+  "Usable_ForestBread": {
+   "cn": "森林面包",
+   "py": "senlinmianbao",
+   "desc": "用森林食材烤制的面包。"
+  },
+  "Component_DeepironOre": {
+   "cn": "深铁矿",
+   "py": "shentiekuang",
+   "desc": "深藏地下的稀有矿石。"
+  },
+  "Equipment_QueensChest": {
+   "cn": "女王胸甲",
+   "py": "nvwangxiongjia",
+   "desc": "为女王量身打造的华贵护甲。"
+  },
+  "Equipment_QueensBoots": {
+   "cn": "女王战靴",
+   "py": "nvwangzhanxue",
+   "desc": "华贵的女王战靴。"
+  },
+  "Equipment_QueensGloves": {
+   "cn": "女王护手",
+   "py": "nvwanghushou",
+   "desc": "华贵的女王护手。"
+  },
+  "Equipment_QueensLegs": {
+   "cn": "女王护腿",
+   "py": "nvwanghutui",
+   "desc": "华贵的女王护腿。"
+  },
+  "Component_Branch": {
+   "cn": "树枝",
+   "py": "shuzhi",
+   "desc": "从树上折下的枝干。"
+  },
+  "Weapon_ShortBow": {
+   "cn": "荆棘短弓",
+   "py": "jingjiduangong",
+   "desc": "轻便的短弓。"
+  },
+  "Ammo_ArrowBronze": {
+   "cn": "青铜箭",
+   "py": "qingtongjian",
+   "desc": "青铜箭头的箭矢。"
+  },
+  "Usable_RawFeralMeat": {
+   "cn": "生猛兽肉",
+   "py": "shengmengshourou",
+   "desc": "野兽的生肉，最好烤熟。"
+  },
+  "Usable_TrollLasange": {
+   "cn": "巨魔千层面",
+   "py": "jumoqiancengmian",
+   "desc": "层层面皮夹着巨魔肉酱。"
+  },
+  "Usable_Meatballs": {
+   "cn": "浆果肉丸",
+   "py": "jiangguorouwan",
+   "desc": "肉丸配浆果，酸甜可口。"
+  },
+  "Usable_ForestStew": {
+   "cn": "森林炖菜",
+   "py": "senlinduncai",
+   "desc": "什么都有的一锅炖。"
+  },
+  "Usable_Berries": {
+   "cn": "浆果",
+   "py": "jiangguo",
+   "desc": "酸甜的野果。"
+  },
+  "Usable_FertilityPotion": {
+   "cn": "促孕药水",
+   "py": "cuyunyaoshui",
+   "desc": "大幅提高受孕几率。"
+  },
+  "Building_Farming_Seeds_BerryBush": {
+   "cn": "浆果丛种子",
+   "py": "jiangguocongzhongzi",
+   "desc": "种下后长出浆果丛。"
+  },
+  "Weapon_AllureStaff": {
+   "cn": "魅惑法杖",
+   "py": "meihuofazhang",
+   "desc": "没人能抵挡这根法杖的魔力——指着谁，谁就任你摆布。"
+  },
+  "Component_Milk": {
+   "cn": "母乳",
+   "py": "muru",
+   "desc": "新鲜的乳汁。"
+  },
+  "Tool_BronzePickaxe": {
+   "cn": "青铜镐",
+   "py": "qingtonggao",
+   "desc": "青铜打造的开采工具。"
+  },
+  "Tool_BronzeAxe": {
+   "cn": "青铜斧",
+   "py": "qingtongfu",
+   "desc": "青铜打造的伐木工具。"
+  },
+  "Weapon_BFS": {
+   "cn": "巨屌大剑",
+   "py": "judiaodajian",
+   "desc": "大到离谱的巨剑，一砍一个准。"
+  },
+  "Weapon_Torch": {
+   "cn": "火把",
+   "py": "huoba",
+   "desc": "照亮黑暗的火把。"
+  },
+  "Horse_Horn": {
+   "cn": "号角",
+   "py": "haojiao",
+   "desc": "召唤坐骑的号角。"
+  },
+  "Component_Sand": {
+   "cn": "沙子",
+   "py": "shazi",
+   "desc": "细密的沙粒，可以烧成玻璃。"
+  },
+  "Component_Glass": {
+   "cn": "玻璃",
+   "py": "boli",
+   "desc": "由沙子烧制而成。"
+  },
+  "Component_EmptyBottle": {
+   "cn": "空玻璃瓶",
+   "py": "kongboliping",
+   "desc": "可以用来装药水。"
+  },
+  "Component_Seed_Werewolf": {
+   "cn": "狼人精种",
+   "py": "langrenjingzhong",
+   "desc": "与狼人交合后取得的种子。"
+  },
+  "Component_Seed_Werebear": {
+   "cn": "熊人精种",
+   "py": "xiongrenjingzhong",
+   "desc": "与熊人交合后取得的种子。"
+  },
+  "Component_Seed_Wereboar": {
+   "cn": "野猪人精种",
+   "py": "yezhurenjingzhong",
+   "desc": "与野猪人交合后取得的种子。"
+  },
+  "Component_Seed_Satyr": {
+   "cn": "萨提尔精种",
+   "py": "satierjingzhong",
+   "desc": "与萨提尔交合后取得的种子。"
+  },
+  "Component_Seed_Troll": {
+   "cn": "巨魔精种",
+   "py": "jumojingzhong",
+   "desc": "与巨魔交合后取得的种子。"
+  },
+  "Component_Seed_Ogre": {
+   "cn": "食人魔精种",
+   "py": "shirenmojingzhong",
+   "desc": "与食人魔交合后取得的种子。"
+  },
+  "Component_Seed_Nightmare": {
+   "cn": "梦魇精种",
+   "py": "mengyanjingzhong",
+   "desc": "与梦魇交合后取得的种子。"
+  },
+  "Component_Seed_Reaper": {
+   "cn": "收割者精种",
+   "py": "shougezhejingzhong",
+   "desc": "与收割者交合后取得的种子。"
+  },
+  "Component_Seed_archdemon": {
+   "cn": "大恶魔精种",
+   "py": "daemojingzhong",
+   "desc": "与大恶魔交合后取得的种子。"
+  },
+  "Component_Seed_Drake": {
+   "cn": "翼龙精种",
+   "py": "yilongjingzhong",
+   "desc": "与翼龙交合后取得的种子。"
+  },
+  "Component_Seed_Dragon": {
+   "cn": "龙精种",
+   "py": "longjingzhong",
+   "desc": "与龙交合后取得的种子。"
+  },
+  "Component_Seed_Human": {
+   "cn": "人类精种",
+   "py": "renleijingzhong",
+   "desc": "人类男性的种子。"
+  },
+  "Component_Seed_Minotaur": {
+   "cn": "牛头人精种",
+   "py": "niutourenjingzhong",
+   "desc": "与牛头人交合后取得的种子。"
+  },
+  "Usable_WoodenDildo": {
+   "cn": "木制假阳具",
+   "py": "muzhijiayangju",
+   "desc": "手工雕刻的木制玩具。"
+  },
+  "Building_Farming_Seeds_Wheat": {
+   "cn": "小麦种子",
+   "py": "xiaomaizhongzi",
+   "desc": "种下后长出小麦。"
+  },
+  "Usable_HealthPotion": {
+   "cn": "生命药水",
+   "py": "shengmingyaoshui",
+   "desc": "恢复生命值。"
+  },
+  "Usable_EnergyPotion": {
+   "cn": "体力药水",
+   "py": "tiliyaoshui",
+   "desc": "恢复体力。"
+  },
+  "Component_Crystal": {
+   "cn": "水晶",
+   "py": "shuijing",
+   "desc": "纯净的能量结晶。"
+  },
+  "Ammo_ArrowIron": {
+   "cn": "铁箭",
+   "py": "tiejian",
+   "desc": "铁制箭头的箭矢。"
+  },
+  "Ammo_ArrowSteel": {
+   "cn": "钢箭",
+   "py": "gangjian",
+   "desc": "钢制箭头的精良箭矢。"
+  },
+  "Equipment_FelineMask": {
+   "cn": "猫科面罩",
+   "py": "maokemianzhao",
+   "desc": "神秘的猫形面具。"
+  },
+  "Equipment_HellfireVisage": {
+   "cn": "地狱火面甲",
+   "py": "diyuhuomianjia",
+   "desc": "燃烧着地狱火的面甲。"
+  },
+  "Equipment_RabbitsGuise": {
+   "cn": "狡兔之面",
+   "py": "jiaotuzhimian",
+   "desc": "机敏兔子的化身面具。"
+  },
+  "Equipment_MaximusWrath": {
+   "cn": "狂暴者之怒",
+   "py": "kuangbaozhezhinu",
+   "desc": "激怒佩戴者的战纹。"
+  },
+  "Equipment_HedonistsShroud": {
+   "cn": "享乐者之蔽",
+   "py": "xianglezhezhibi",
+   "desc": "纵情享乐者的遮羞披巾。"
+  },
+  "Servant_Troll": {
+   "cn": "巨魔之耳",
+   "py": "jumozhier",
+   "desc": "证明你驯服了巨魔的战利品。"
+  },
+  "Servant_Ogre": {
+   "cn": "食人魔之牙",
+   "py": "shirenmozhiya",
+   "desc": "证明你驯服了食人魔的战利品。"
+  },
+  "Servant_Werewolf": {
+   "cn": "狼人之牙",
+   "py": "langrenzhiya",
+   "desc": "证明你驯服了狼人的战利品。"
+  },
+  "Servant_Werebear": {
+   "cn": "熊人之爪",
+   "py": "xiongrenzhizhao",
+   "desc": "证明你驯服了熊人的战利品。"
+  },
+  "Servant_Wereboar": {
+   "cn": "野猪人之牙",
+   "py": "yezhurenzhiya",
+   "desc": "证明你驯服了野猪人的战利品。"
+  },
+  "Servant_Satyr": {
+   "cn": "萨提尔之须",
+   "py": "satierzhixu",
+   "desc": "证明你驯服了萨提尔的战利品。"
+  },
+  "Servant_Minotaur": {
+   "cn": "牛头人之角",
+   "py": "niutourenzhijiao",
+   "desc": "证明你驯服了牛头人的战利品。"
+  },
+  "Servant_Drake": {
+   "cn": "翼龙之鳞",
+   "py": "yilongzhilin",
+   "desc": "证明你驯服了翼龙的战利品。"
+  },
+  "Servant_Nightmare": {
+   "cn": "梦魇之肋",
+   "py": "mengyanzhile",
+   "desc": "证明你驯服了梦魇的战利品。"
+  },
+  "Servant_Reaper": {
+   "cn": "收割者之棘",
+   "py": "shougezhezhiji",
+   "desc": "证明你驯服了收割者的战利品。"
+  },
+  "Servant_Archdemon": {
+   "cn": "大恶魔图腾",
+   "py": "daemotuteng",
+   "desc": "证明你驯服了大恶魔的战利品。"
+  },
+  "Servant_Dragon": {
+   "cn": "龙鳞",
+   "py": "longlin",
+   "desc": "证明你驯服了龙的战利品。"
+  },
+  "Servant_Slave": {
+   "cn": "奴隶项圈",
+   "py": "nulixiangquan",
+   "desc": "宣告所有权的奴隶项圈。"
+  },
+  "Collectible_Deck": {
+   "cn": "卡牌一副",
+   "py": "kapaiyifu",
+   "desc": "一套可收集的卡牌。"
+  },
+  "Component_Evercoal": {
+   "cn": "永燃炭",
+   "py": "yongrantan",
+   "desc": "永不熄灭的神秘煤炭。"
+  },
+  "Weapon_Spear_Disgrace": {
+   "cn": "耻辱之矛",
+   "py": "chiruzhimao",
+   "desc": "刻满羞辱铭文的处刑之矛。"
+  },
+  "Equipment_MaskoftheHollow": {
+   "cn": "空洞面具",
+   "py": "kongdongmianju",
+   "desc": "面具之下空无一物。"
+  },
+  "Tool_BlacksteelPickaxe": {
+   "cn": "黑钢镐",
+   "py": "heiganggao",
+   "desc": "顶级黑钢制成的开采工具。"
+  },
+  "Tool_BlacksteelAxe": {
+   "cn": "黑钢斧",
+   "py": "heigangfu",
+   "desc": "顶级黑钢制成的伐木工具。"
+  },
+  "Component_MaidensRestKey": {
+   "cn": "少女之钥",
+   "py": "shaonvzhiyao",
+   "desc": "开启少女安息之处的钥匙。"
+  },
+  "Usable_StoneDIldo": {
+   "cn": "石制假阳具",
+   "py": "shizhijiayangju",
+   "desc": "沉甸甸的石制玩具。"
+  },
+  "Component_MineKey": {
+   "cn": "矿区钥匙",
+   "py": "kuangquyaoshi",
+   "desc": "开启矿洞深处的钥匙。"
+  },
+  "Weapon_FleshmarkStaff": {
+   "cn": "肉印法杖",
+   "py": "rouyinfazhang",
+   "desc": "在血肉上留下烙印的法杖。"
+  },
+  "Usable_HeatResistancePotion": {
+   "cn": "耐热药水",
+   "py": "naireyaoshui",
+   "desc": "短时间抵抗酷热。"
+  },
+  "Usable_ColdResistancePotion": {
+   "cn": "耐寒药水",
+   "py": "naihanyaoshui",
+   "desc": "短时间抵抗严寒。"
+  },
+  "Component_IslandKey": {
+   "cn": "锈迹钥匙",
+   "py": "xiujiyaoshi",
+   "desc": "锈迹斑斑的岛屿钥匙。"
+  },
+  "Component_IslandKey2": {
+   "cn": "海藻钥匙",
+   "py": "haizaoyaoshi",
+   "desc": "缠绕着海藻的钥匙。"
+  },
+  "Component_BeachKey": {
+   "cn": "沙中钥匙",
+   "py": "shazhongyaoshi",
+   "desc": "沙子里捡到的钥匙。"
+  },
+  "Component_SkeletonKey": {
+   "cn": "骷髅钥匙",
+   "py": "kulouyaoshi",
+   "desc": "传说能打开所有锁的钥匙。"
+  },
+  "Component_Nightweave": {
+   "cn": "夜织布",
+   "py": "yezhibu",
+   "desc": "泛着微光的奇异织物。"
+  },
+  "Component_Silk": {
+   "cn": "丝绸",
+   "py": "sichou",
+   "desc": "柔滑的高级织材。"
+  },
+  "Component_Resin": {
+   "cn": "树脂",
+   "py": "shuzhi",
+   "desc": "树液凝结而成，可作粘合剂。"
+  },
+  "Component_Tin": {
+   "cn": "锡块",
+   "py": "xikuai",
+   "desc": "柔软的金属，合金原料。"
+  },
+  "Component_InsectIchor": {
+   "cn": "昆虫黏液",
+   "py": "kunchongnianye",
+   "desc": "从大型昆虫体内提取的体液。"
+  },
+  "Component_DemonIchor": {
+   "cn": "恶魔黏液",
+   "py": "emonianye",
+   "desc": "散发着邪恶气息的体液。"
+  },
+  "Component_Leather": {
+   "cn": "皮革",
+   "py": "pige",
+   "desc": "鞣制完成的皮革。"
+  },
+  "Component_DragonHide": {
+   "cn": "龙皮",
+   "py": "longpi",
+   "desc": "鞣制后的龙鳞皮，极其珍贵。"
+  },
+  "Component_CrystalFragment": {
+   "cn": "水晶碎片",
+   "py": "shuijingsuipian",
+   "desc": "破碎的水晶残片。"
+  },
+  "Equipment_ScoutChest": {
+   "cn": "斥候上衣",
+   "py": "chihoushangyi",
+   "desc": "轻便贴身的斥候装束。"
+  },
+  "Equipment_ScoutBoots": {
+   "cn": "斥候轻靴",
+   "py": "chihouqingxue",
+   "desc": "静音柔软的轻靴。"
+  },
+  "Equipment_ScoutGloves": {
+   "cn": "斥候手套",
+   "py": "chihoushoutao",
+   "desc": "轻便灵巧的斥候手套。"
+  },
+  "Equipment_ScoutLegs": {
+   "cn": "斥候短裙",
+   "py": "chihouduanqun",
+   "desc": "便于行动的斥候短裙。"
+  },
+  "Equipment_SentinelChest": {
+   "cn": "哨兵上衣",
+   "py": "shaobingshangyi",
+   "desc": "哨兵的制式装束。"
+  },
+  "Equipment_SentinelBoots": {
+   "cn": "哨兵战靴",
+   "py": "shaobingzhanxue",
+   "desc": "哨兵的制式战靴。"
+  },
+  "Equipment_SentinelGloves": {
+   "cn": "哨兵手套",
+   "py": "shaobingshoutao",
+   "desc": "哨兵的制式手套。"
+  },
+  "Equipment_SentinelLegs": {
+   "cn": "哨兵长裤",
+   "py": "shaobingchangku",
+   "desc": "耐用的哨兵长裤。"
+  },
+  "Equipment_ConsortsChest": {
+   "cn": "侍妃胸甲",
+   "py": "shifeixiongjia",
+   "desc": "侍妃的华丽护甲。"
+  },
+  "Equipment_ConsortsBoots": {
+   "cn": "侍妃战靴",
+   "py": "shifeizhanxue",
+   "desc": "侍妃的华丽战靴。"
+  },
+  "Equipment_ConsortsGloves": {
+   "cn": "侍妃护手",
+   "py": "shifeihushou",
+   "desc": "侍妃的华丽护手。"
+  },
+  "Equipment_ConsortsLegs": {
+   "cn": "侍妃短裤",
+   "py": "shifeiduanku",
+   "desc": "侍妃的贴身护具。"
+  },
+  "Component_Oil": {
+   "cn": "食用油",
+   "py": "shiyongyou",
+   "desc": "做菜用的油脂。"
+  },
+  "Component_SpiceMix": {
+   "cn": "香料混合",
+   "py": "xiangliaohunhe",
+   "desc": "让料理更美味的调味料。"
+  },
+  "Component_Herbs": {
+   "cn": "草药",
+   "py": "caoyao",
+   "desc": "炼金与料理常用的香草。"
+  },
+  "Component_Flour": {
+   "cn": "面粉",
+   "py": "mianfen",
+   "desc": "磨制的小麦粉。"
+  },
+  "Component_DrakeMeat": {
+   "cn": "翼龙肉",
+   "py": "yilongrou",
+   "desc": "翼龙的鲜肉。"
+  },
+  "Component_DemonMeat": {
+   "cn": "恶魔肉",
+   "py": "emorou",
+   "desc": "恶魔的肉，散发着诡异热气。"
+  },
+  "Component_TrollkinMeat": {
+   "cn": "巨魔肉",
+   "py": "jumorou",
+   "desc": "巨魔族的肉，韧性十足。"
+  },
+  "Component_InsectMeat": {
+   "cn": "虫肉",
+   "py": "chongrou",
+   "desc": "虫类的肉质，高蛋白。"
+  },
+  "Component_CactusPulp": {
+   "cn": "仙人掌果肉",
+   "py": "xianrenzhangguorou",
+   "desc": "多汁的仙人掌果肉。"
+  },
+  "Usable_DrakeRoast": {
+   "cn": "烤翼龙肉",
+   "py": "kaoyilongrou",
+   "desc": "外焦里嫩的翼龙烤肉。"
+  },
+  "Usable_DemonBurger": {
+   "cn": "恶魔汉堡",
+   "py": "emohanbao",
+   "desc": "咬一口仿佛在燃烧。"
+  },
+  "Usable_GlowCake": {
+   "cn": "荧光蛋糕",
+   "py": "yingguangdangao",
+   "desc": "微微发光的蛋糕，怎么看都很可疑。"
+  },
+  "Usable_Deathbread": {
+   "cn": "死亡面包",
+   "py": "siwangmianbao",
+   "desc": "吃了它，也许真的会死。"
+  },
+  "Component_GlowMushroom": {
+   "cn": "发光蘑菇",
+   "py": "faguangmogu",
+   "desc": "在黑暗中散发幽光的蘑菇。"
+  },
+  "Component_Deathroot": {
+   "cn": "死亡之根",
+   "py": "siwangzhigen",
+   "desc": "含有剧毒的深色根茎。"
+  },
+  "Equipment_QueensChestT2": {
+   "cn": "女王胸甲 T2",
+   "py": "nvwangxiongjia T2",
+   "desc": "为女王量身打造的华贵护甲。"
+  },
+  "Equipment_QueensChestT3": {
+   "cn": "女王胸甲 T3",
+   "py": "nvwangxiongjia T3",
+   "desc": "为女王量身打造的华贵护甲。"
+  },
+  "Equipment_QueensLegsT2": {
+   "cn": "女王护腿 T2",
+   "py": "nvwanghutui T2",
+   "desc": "华贵的女王护腿。"
+  },
+  "Equipment_QueensLegsT3": {
+   "cn": "女王护腿 T3",
+   "py": "nvwanghutui T3",
+   "desc": "华贵的女王护腿。"
+  },
+  "Equipment_QueensBootsT2": {
+   "cn": "女王战靴 T2",
+   "py": "nvwangzhanxue T2",
+   "desc": "华贵的女王战靴。"
+  },
+  "Equipment_QueensBootsT3": {
+   "cn": "女王战靴 T3",
+   "py": "nvwangzhanxue T3",
+   "desc": "华贵的女王战靴。"
+  },
+  "Equipment_QueensGlovesT2": {
+   "cn": "女王护手 T2",
+   "py": "nvwanghushou T2",
+   "desc": "华贵的女王护手。"
+  },
+  "Equipment_QueensGlovesT3": {
+   "cn": "女王护手 T3",
+   "py": "nvwanghushou T3",
+   "desc": "华贵的女王护手。"
+  },
+  "Equipment_ConsortsChestT2": {
+   "cn": "侍妃胸甲 T2",
+   "py": "shifeixiongjia T2",
+   "desc": "侍妃的华丽护甲。"
+  },
+  "Equipment_ConsortsChestT3": {
+   "cn": "侍妃胸甲 T3",
+   "py": "shifeixiongjia T3",
+   "desc": "侍妃的华丽护甲。"
+  },
+  "Equipment_ConsortsLegsT2": {
+   "cn": "侍妃短裤 T2",
+   "py": "shifeiduanku T2",
+   "desc": "侍妃的贴身护具。"
+  },
+  "Equipment_ConsortsLegsT3": {
+   "cn": "侍妃短裤 T3",
+   "py": "shifeiduanku T3",
+   "desc": "侍妃的贴身护具。"
+  },
+  "Equipment_ConsortsGlovesT2": {
+   "cn": "侍妃护手 T2",
+   "py": "shifeihushou T2",
+   "desc": "侍妃的华丽护手。"
+  },
+  "Equipment_ConsortsGlovesT3": {
+   "cn": "侍妃护手 T3",
+   "py": "shifeihushou T3",
+   "desc": "侍妃的华丽护手。"
+  },
+  "Equipment_ConsortsBootsT2": {
+   "cn": "侍妃战靴 T2",
+   "py": "shifeizhanxue T2",
+   "desc": "侍妃的华丽战靴。"
+  },
+  "Equipment_ConsortsBootsT3": {
+   "cn": "侍妃战靴 T3",
+   "py": "shifeizhanxue T3",
+   "desc": "侍妃的华丽战靴。"
+  },
+  "Equipment_Horns1": {
+   "cn": "小角饰",
+   "py": "xiaojiaoshi",
+   "desc": "一对小巧的角。"
+  },
+  "Equipment_Horns2": {
+   "cn": "弯羊角饰",
+   "py": "wanyangjiaoshi",
+   "desc": "卷曲的公羊角。"
+  },
+  "Equipment_Horns3": {
+   "cn": "牛角饰",
+   "py": "niujiaoshi",
+   "desc": "粗壮的牛角。"
+  },
+  "Equipment_Collar": {
+   "cn": "项圈",
+   "py": "xiangquan",
+   "desc": "象征所有权的皮革项圈。"
+  },
+  "Equipment_NomadsChestT2": {
+   "cn": "游民上衣 T2",
+   "py": "youminshangyi T2",
+   "desc": "游荡者与拾荒者的惯用装束：轻便、实用。"
+  },
+  "Equipment_NomadsBootsT2": {
+   "cn": "游民靴 T2",
+   "py": "youminxue T2",
+   "desc": "游荡者与拾荒者的惯用装束：轻便、实用。"
+  },
+  "Equipment_NomadsGlovesT2": {
+   "cn": "游民手套 T2",
+   "py": "youminshoutao T2",
+   "desc": "游荡者与拾荒者的惯用装束：轻便、实用。"
+  },
+  "Equipment_NomadsLegsT2": {
+   "cn": "游民短裙 T2",
+   "py": "youminduanqun T2",
+   "desc": "游荡者与拾荒者的惯用装束：轻便、实用。"
+  },
+  "Equipment_NomadsChestT3": {
+   "cn": "游民上衣 T3",
+   "py": "youminshangyi T3",
+   "desc": "游荡者与拾荒者的惯用装束：轻便、实用。"
+  },
+  "Equipment_NomadsBootsT3": {
+   "cn": "游民靴 T3",
+   "py": "youminxue T3",
+   "desc": "游荡者与拾荒者的惯用装束：轻便、实用。"
+  },
+  "Equipment_NomadsGlovesT3": {
+   "cn": "游民手套 T3",
+   "py": "youminshoutao T3",
+   "desc": "游荡者与拾荒者的惯用装束：轻便、实用。"
+  },
+  "Equipment_NomadsLegsT3": {
+   "cn": "游民短裙 T3",
+   "py": "youminduanqun T3",
+   "desc": "游荡者与拾荒者的惯用装束：轻便、实用。"
+  },
+  "Equipment_ScoutChestT2": {
+   "cn": "斥候上衣 T2",
+   "py": "chihoushangyi T2",
+   "desc": "轻便贴身的斥候装束。"
+  },
+  "Equipment_ScoutBootsT2": {
+   "cn": "斥候轻靴 T2",
+   "py": "chihouqingxue T2",
+   "desc": "静音柔软的轻靴。"
+  },
+  "Equipment_ScoutGlovesT2": {
+   "cn": "斥候手套 T2",
+   "py": "chihoushoutao T2",
+   "desc": "轻便灵巧的斥候手套。"
+  },
+  "Equipment_ScoutLegsT2": {
+   "cn": "斥候短裙 T2",
+   "py": "chihouduanqun T2",
+   "desc": "便于行动的斥候短裙。"
+  },
+  "Equipment_ScoutChestT3": {
+   "cn": "斥候上衣 T3",
+   "py": "chihoushangyi T3",
+   "desc": "轻便贴身的斥候装束。"
+  },
+  "Equipment_ScoutBootsT3": {
+   "cn": "斥候轻靴 T3",
+   "py": "chihouqingxue T3",
+   "desc": "静音柔软的轻靴。"
+  },
+  "Equipment_ScoutGlovesT3": {
+   "cn": "斥候手套 T3",
+   "py": "chihoushoutao T3",
+   "desc": "轻便灵巧的斥候手套。"
+  },
+  "Equipment_ScoutLegsT3": {
+   "cn": "斥候短裙 T3",
+   "py": "chihouduanqun T3",
+   "desc": "便于行动的斥候短裙。"
+  },
+  "Equipment_SentinelChestT2": {
+   "cn": "哨兵上衣 T2",
+   "py": "shaobingshangyi T2",
+   "desc": "哨兵的制式装束。"
+  },
+  "Equipment_SentinelBootsT2": {
+   "cn": "哨兵战靴 T2",
+   "py": "shaobingzhanxue T2",
+   "desc": "哨兵的制式战靴。"
+  },
+  "Equipment_SentinelGlovesT2": {
+   "cn": "哨兵手套 T2",
+   "py": "shaobingshoutao T2",
+   "desc": "哨兵的制式手套。"
+  },
+  "Equipment_SentinelLegsT2": {
+   "cn": "哨兵长裤 T2",
+   "py": "shaobingchangku T2",
+   "desc": "耐用的哨兵长裤。"
+  },
+  "Equipment_SentinelChestT3": {
+   "cn": "哨兵上衣 T3",
+   "py": "shaobingshangyi T3",
+   "desc": "哨兵的制式装束。"
+  },
+  "Equipment_SentinelBootsT3": {
+   "cn": "哨兵战靴 T3",
+   "py": "shaobingzhanxue T3",
+   "desc": "哨兵的制式战靴。"
+  },
+  "Equipment_SentinelGlovesT3": {
+   "cn": "哨兵手套 T3",
+   "py": "shaobingshoutao T3",
+   "desc": "哨兵的制式手套。"
+  },
+  "Equipment_SentinelLegsT3": {
+   "cn": "哨兵长裤 T3",
+   "py": "shaobingchangku T3",
+   "desc": "耐用的哨兵长裤。"
+  },
+  "Equipment_GuardsChestT2": {
+   "cn": "卫兵胸甲 T2",
+   "py": "weibingxiongjia T2",
+   "desc": "皮衬铜甲，商队护卫的信赖之选。"
+  },
+  "Equipment_GuardsBootsT2": {
+   "cn": "卫兵战靴 T2",
+   "py": "weibingzhanxue T2",
+   "desc": "皮衬铜甲战靴。"
+  },
+  "Equipment_GuardsGlovesT2": {
+   "cn": "卫兵手甲 T2",
+   "py": "weibingshoujia T2",
+   "desc": "皮衬铜甲护手。"
+  },
+  "Equipment_GuardsLegsT2": {
+   "cn": "卫兵绑腿 T2",
+   "py": "weibingbangtui T2",
+   "desc": "皮衬铜甲护腿，结实耐用。"
+  },
+  "Equipment_GuardsChestT3": {
+   "cn": "卫兵胸甲 T3",
+   "py": "weibingxiongjia T3",
+   "desc": "皮衬铜甲，商队护卫的信赖之选。"
+  },
+  "Equipment_GuardsBootsT3": {
+   "cn": "卫兵战靴 T3",
+   "py": "weibingzhanxue T3",
+   "desc": "皮衬铜甲战靴。"
+  },
+  "Equipment_GuardsGlovesT3": {
+   "cn": "卫兵手甲 T3",
+   "py": "weibingshoujia T3",
+   "desc": "皮衬铜甲护手。"
+  },
+  "Equipment_GuardsLegsT3": {
+   "cn": "卫兵绑腿 T3",
+   "py": "weibingbangtui T3",
+   "desc": "皮衬铜甲护腿，结实耐用。"
+  },
+  "Equipment_WardensChestT2": {
+   "cn": "守望者胸甲 T2",
+   "py": "shouwangzhexiongjia T2",
+   "desc": "钢锻硫淬，边陲执法者的制式甲。"
+  },
+  "Equipment_WardensLegsT2": {
+   "cn": "守望者腰甲 T2",
+   "py": "shouwangzheyaojia T2",
+   "desc": "钢锻硫淬的护腰甲。"
+  },
+  "Equipment_WardensGlovesT2": {
+   "cn": "守望者手甲 T2",
+   "py": "shouwangzheshoujia T2",
+   "desc": "钢锻硫淬的护手。"
+  },
+  "Equipment_WardensBootsT2": {
+   "cn": "守望者战靴 T2",
+   "py": "shouwangzhezhanxue T2",
+   "desc": "钢锻硫淬的战靴。"
+  },
+  "Equipment_WardensChestT3": {
+   "cn": "守望者胸甲 T3",
+   "py": "shouwangzhexiongjia T3",
+   "desc": "钢锻硫淬，边陲执法者的制式甲。"
+  },
+  "Equipment_WardensLegsT3": {
+   "cn": "守望者腰甲 T3",
+   "py": "shouwangzheyaojia T3",
+   "desc": "钢锻硫淬的护腰甲。"
+  },
+  "Equipment_WardensGlovesT3": {
+   "cn": "守望者手甲 T3",
+   "py": "shouwangzheshoujia T3",
+   "desc": "钢锻硫淬的护手。"
+  },
+  "Equipment_WardensBootsT3": {
+   "cn": "守望者战靴 T3",
+   "py": "shouwangzhezhanxue T3",
+   "desc": "钢锻硫淬的战靴。"
+  },
+  "Equipment_VanguardsChestT2": {
+   "cn": "先锋胸甲 T2",
+   "py": "xianfengxiongjia T2",
+   "desc": "深炉重锻的黑钢甲，战争之印。"
+  },
+  "Equipment_VanguardsBootsT2": {
+   "cn": "先锋战靴 T2",
+   "py": "xianfengzhanxue T2",
+   "desc": "黑钢锻造的战靴。"
+  },
+  "Equipment_VanguardsGlovesT2": {
+   "cn": "先锋手甲 T2",
+   "py": "xianfengshoujia T2",
+   "desc": "黑钢锻造的护手。"
+  },
+  "Equipment_VanguardsLegsT2": {
+   "cn": "先锋战裙 T2",
+   "py": "xianfengzhanqun T2",
+   "desc": "黑钢锻造的护身战裙。"
+  },
+  "Equipment_VanguardsChestT3": {
+   "cn": "先锋胸甲 T3",
+   "py": "xianfengxiongjia T3",
+   "desc": "深炉重锻的黑钢甲，战争之印。"
+  },
+  "Equipment_VanguardsBootsT3": {
+   "cn": "先锋战靴 T3",
+   "py": "xianfengzhanxue T3",
+   "desc": "黑钢锻造的战靴。"
+  },
+  "Equipment_VanguardsGlovesT3": {
+   "cn": "先锋手甲 T3",
+   "py": "xianfengshoujia T3",
+   "desc": "黑钢锻造的护手。"
+  },
+  "Equipment_VanguardsLegsT3": {
+   "cn": "先锋战裙 T3",
+   "py": "xianfengzhanqun T3",
+   "desc": "黑钢锻造的护身战裙。"
+  },
+  "Equipment_Ears": {
+   "cn": "兽耳饰",
+   "py": "shouershi",
+   "desc": "毛茸茸的动物耳朵。"
+  },
+  "Component_ClueDemonicChest": {
+   "cn": "陨侍之碑",
+   "py": "yunshizhibei",
+   "desc": "刻有堕落侍妃传说的石板。"
+  },
+  "Component_ClueDemonicLegs": {
+   "cn": "恒焰之碑",
+   "py": "hengyanzhibei",
+   "desc": "刻有永恒之焰传说的石板。"
+  },
+  "Component_ClueDemonicBoots": {
+   "cn": "不息行军之碑",
+   "py": "buxixingjunzhibei",
+   "desc": "刻有亡灵行军传说的石板。"
+  },
+  "Component_ClueDemonicGloves": {
+   "cn": "缚触之碑",
+   "py": "fuchuzhibei",
+   "desc": "刻有束缚之触传说的石板。"
+  },
+  "Component_ClueGhostChest": {
+   "cn": "绯红之心羊皮卷",
+   "py": "feihongzhixinyangpijuan",
+   "desc": "记载绯红之心秘密的羊皮卷。"
+  },
+  "Component_ClueGhostLegs": {
+   "cn": "弃恩羊皮卷",
+   "py": "qienyangpijuan",
+   "desc": "记载被遗忘恩典的羊皮卷。"
+  },
+  "Component_ClueGhostBoots": {
+   "cn": "终步羊皮卷",
+   "py": "zhongbuyangpijuan",
+   "desc": "记载最后一步传说的羊皮卷。"
+  },
+  "Component_ClueGhostGloves": {
+   "cn": "天鹅绒罪孽羊皮卷",
+   "py": "tianerongzuinieyangpijuan",
+   "desc": "记载丝绒之罪的羊皮卷。"
+  },
+  "Equipment_BodyRope": {
+   "cn": "缚身绳",
+   "py": "fushensheng",
+   "desc": "粗糙的麻绳，用途自不必说。"
+  },
+  "Equipment_Bodyharness": {
+   "cn": "束身挽具",
+   "py": "shushenwanju",
+   "desc": "紧贴肌肤的皮革束具。"
+  },
+  "Equipment_Horns4": {
+   "cn": "发光角饰",
+   "py": "faguangjiaoshi",
+   "desc": "散发微光的弯角。"
+  },
+  "Equipment_Horns5": {
+   "cn": "发光角饰·大",
+   "py": "faguangjiaoshi·da",
+   "desc": "更为巨大的发光角。"
+  },
+  "Equipment_Horns6": {
+   "cn": "新月角饰",
+   "py": "xinyuejiaoshi",
+   "desc": "据说是来自凡世之外的恶魔所佩戴的角，至今仍带着虚空的寒意。"
+  },
+  "Component_NullStone": {
+   "cn": "虚空铭石",
+   "py": "xukongmingshi",
+   "desc": "蚀刻着虚空符文的磁石。"
+  },
+  "Component_AlphaHeart": {
+   "cn": "浴血兽王之心",
+   "py": "yuxueshouwangzhixin",
+   "desc": "从兽王体内剜出的战利品。"
+  },
+  "Taming_Werewolf": {
+   "cn": "狼人信息素",
+   "py": "langrenxinxisu",
+   "desc": "吸引狼人的信息素。"
+  },
+  "Taming_Werebear": {
+   "cn": "熊人信息素",
+   "py": "xiongrenxinxisu",
+   "desc": "吸引熊人的信息素。"
+  },
+  "Taming_Wereboar": {
+   "cn": "野猪人信息素",
+   "py": "yezhurenxinxisu",
+   "desc": "吸引野猪人的信息素。"
+  },
+  "Taming_Satyr": {
+   "cn": "萨提尔信息素",
+   "py": "satierxinxisu",
+   "desc": "吸引萨提尔的信息素。"
+  },
+  "Taming_Minotaur": {
+   "cn": "牛头人信息素",
+   "py": "niutourenxinxisu",
+   "desc": "吸引牛头人的信息素。"
+  },
+  "Taming_Ogre": {
+   "cn": "食人魔信息素",
+   "py": "shirenmoxinxisu",
+   "desc": "吸引食人魔的信息素。"
+  },
+  "Taming_Troll": {
+   "cn": "巨魔信息素",
+   "py": "jumoxinxisu",
+   "desc": "吸引巨魔的信息素。"
+  },
+  "Taming_Drake": {
+   "cn": "翼龙信息素",
+   "py": "yilongxinxisu",
+   "desc": "吸引翼龙的信息素。"
+  },
+  "Taming_Nightmare": {
+   "cn": "梦魇信息素",
+   "py": "mengyanxinxisu",
+   "desc": "吸引梦魇的信息素。"
+  },
+  "Taming_Reaper": {
+   "cn": "收割者信息素",
+   "py": "shougezhexinxisu",
+   "desc": "吸引收割者的信息素。"
+  },
+  "Taming_Archdemon": {
+   "cn": "大恶魔信息素",
+   "py": "daemoxinxisu",
+   "desc": "吸引大恶魔的信息素。"
+  },
+  "Equipment_TheSovereign": {
+   "cn": "君权",
+   "py": "junquan",
+   "desc": "统治者的信物。"
+  },
+  "Equipment_TheQuicksilverLoop": {
+   "cn": "水银指环",
+   "py": "shuiyinzhihuan",
+   "desc": "流动如水的银色指环。"
+  },
+  "Equipment_TheConsortBond": {
+   "cn": "侍妃之缚",
+   "py": "shifeizhifu",
+   "desc": "与侍妃缔结契约的信物。"
+  },
+  "Equipment_GoldenDeath": {
+   "cn": "黄金之死",
+   "py": "huangjinzhisi",
+   "desc": "华贵而致命。"
+  },
+  "Equipment_AzureWard": {
+   "cn": "碧蓝守护",
+   "py": "bilanshouhu",
+   "desc": "泛着碧蓝光泽的护符。"
+  },
+  "Equipment_TheTitheStuds": {
+   "cn": "什一奉献钉",
+   "py": "shenyifengxianding",
+   "desc": "象征奉献的穿刺钉饰。"
+  },
+  "Equipment_TheLeashloop": {
+   "cn": "牵引环",
+   "py": "qianyinhuan",
+   "desc": "挂在项圈上的精致拉环。"
+  },
+  "Equipment_TheBreathkeeper": {
+   "cn": "守息者",
+   "py": "shouxizhe",
+   "desc": "守护佩戴者呼吸的护符。"
+  },
+  "Equipment_OathmarkPiercing": {
+   "cn": "誓痕穿刺",
+   "py": "shihenchuanci",
+   "desc": "铭刻誓约的穿刺饰。"
+  },
+  "Equipment_ChainsOfDesire": {
+   "cn": "欲望之链",
+   "py": "yuwangzhilian",
+   "desc": "束缚欲望的锁链。"
+  },
+  "Equipment_ChainsOfLust": {
+   "cn": "情欲之链",
+   "py": "qingyuzhilian",
+   "desc": "越挣扎越收紧的锁链。"
+  },
+  "Equipment_GodessChest": {
+   "cn": "维莱拉之轭",
+   "py": "weilailazhie",
+   "desc": "女神维莱拉的镣铐，佩戴者将被其垂青。"
+  },
+  "Equipment_GodessLegs": {
+   "cn": "维莱拉之炽",
+   "py": "weilailazhichi",
+   "desc": "女神维莱拉的灼热爱意。"
+  },
+  "Equipment_GodessGloves": {
+   "cn": "维莱拉之握",
+   "py": "weilailazhiwo",
+   "desc": "女神维莱拉的掌中之物。"
+  },
+  "Equipment_GodessBoots": {
+   "cn": "维莱拉之痕",
+   "py": "weilailazhihen",
+   "desc": "女神维莱拉行走世间留下的足迹。"
+  },
+  "Equipment_Kleptomaniac": {
+   "cn": "神偷之指",
+   "py": "shentouzhizhi",
+   "desc": "让双手更快、更隐秘。"
+  },
+  "Equipment_Scholar": {
+   "cn": "学者之戒",
+   "py": "xuezhezhijie",
+   "desc": "增强心智与学识。"
+  },
+  "Equipment_Frenzy": {
+   "cn": "狂人之戒",
+   "py": "kuangrenzhijie",
+   "desc": "失控般的疯狂力量。"
+  },
+  "Weapon_HuntingBow": {
+   "cn": "钢脊长弓",
+   "py": "gangjizhanggong",
+   "desc": "强劲的狩猎长弓。"
+  },
+  "Weapon_Crowdsmercy": {
+   "cn": "万众慈悲",
+   "py": "wanzhongcibei",
+   "desc": "刽子手之剑，斩落无数头颅。"
+  },
+  "Ammo_ArrowStone": {
+   "cn": "石箭",
+   "py": "shijian",
+   "desc": "石制箭头的简易箭矢。"
+  },
+  "Weapon_Bronzeshortbow": {
+   "cn": "青铜加固短弓",
+   "py": "qingtongjiaguduangong",
+   "desc": "青铜加固的短弓。"
+  },
+  "Component_SeveredDreadhorn": {
+   "cn": "斩断的恐角",
+   "py": "zhanduandekongjiao",
+   "desc": "从恐惧魔物头上斩下的角。"
+  },
+  "Component_CharredHellfiendSkull": {
+   "cn": "焦黑狱魔颅骨",
+   "py": "jiaoheiyumolugu",
+   "desc": "烧焦的狱魔头骨。"
+  },
+  "Component_PulsingAbyssalCore": {
+   "cn": "搏动的深渊之核",
+   "py": "bodongdeshenyuanzhihe",
+   "desc": "仍在跳动着的深渊核心。"
+  },
+  "Component_ShatteredInfernalWing": {
+   "cn": "破碎的炼狱之翼",
+   "py": "posuidelianyuzhiyi",
+   "desc": "炼狱魔物的残翼。"
+  },
+  "Component_SurveyDevice": {
+   "cn": "勘测装置",
+   "py": "kancezhuangzhi",
+   "desc": "用于勘测地形的神秘装置。"
+  },
+  "Component_ArchdemonGland": {
+   "cn": "大恶魔种腺",
+   "py": "daemozhongxian",
+   "desc": "大恶魔的种子腺体。"
+  },
+  "Collectible_Library": {
+   "cn": "藏书集",
+   "py": "cangshuji",
+   "desc": "一整套可收藏的书籍。"
+  },
+  "Component_CryptKey": {
+   "cn": "墓穴钥匙",
+   "py": "muxueyaoshi",
+   "desc": "开启地下墓穴的钥匙。"
+  }
+ }
+}

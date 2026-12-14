@@ -1,0 +1,44 @@
+{
+  "game_version": "26.11.22",
+  "trainer_version": "1.2.0",
+  "engine": "UE 5.6.1 (CL-44394996)",
+  "game_sha256": "b179df48cc45202696b0b75c1b2010dc3b12249902edc0db4ede5420e5b41ca9",
+  "source_dll_sha256": "3db6ee9212be653957a1ba7c503c2bf4cd148901a0f8019b854b215a3fff02ea",
+  "patches": [
+    {
+      "name": "UObject::ProcessEvent",
+      "old_rva": "0x1619690",
+      "new_rva": "0x160d1d0",
+      "expected_sites": 1,
+      "validation": "Unique exact 32-byte prologue match; masked 62-byte signature also unique."
+    },
+    {
+      "name": "UObject::FindFunctionChecked",
+      "old_rva": "0x16159b0",
+      "new_rva": "0x16094f0",
+      "expected_sites": 9,
+      "validation": "Unique exact 24-byte prologue match; masked 48-byte signature also unique."
+    },
+    {
+      "name": "FName::ToString",
+      "old_rva": "0x13fadb0",
+      "new_rva": "0x13ef820",
+      "expected_sites": 1,
+      "validation": "Unique masked 93-byte signature match."
+    },
+    {
+      "name": "Engine global pointer",
+      "old_rva": "0x9dfe610",
+      "new_rva": "0x9c17610",
+      "expected_sites": 6,
+      "validation": "Initializer uniquely matched from RVA 0x3415720 to 0x340bd80; new pointer resolved from its RIP-relative store."
+    },
+    {
+      "name": "GUObjectArray",
+      "old_rva": "0xa0bb550",
+      "new_rva": "0x9ec9cd0",
+      "expected_sites": 7,
+      "validation": "Two independently matched object-array walkers resolve the same new address; count field at +0x14 agrees."
+    }
+  ]
+}

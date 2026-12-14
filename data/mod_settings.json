@@ -1,0 +1,13 @@
+{
+  "hotkey": 45,
+  "lang": "zh",
+  "favorites": [],
+  "lock_health": 0,
+  "lock_energy": 0,
+  "lock_hunger": 0,
+  "lock_thirst": 0,
+  "lock_oxygen": 0,
+  "lock_weight": 0,
+  "lock_rest": 0,
+  "max_weight_target": 0,
+}
