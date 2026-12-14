@@ -1,4 +1,4 @@
-# 荒岛修改器 — WickedIslandTrainer v1.2.0
+# 荒岛修改器 — WickedIslandTrainer v1.2.1
 
 适配：**Wicked Island 26.11.22（UE 5.6.1 / CL-44394996）**。
 
@@ -10,6 +10,9 @@
 ## 本版更新
 
 - 更新新版 `ProcessEvent`、对象查找、`FName::ToString`、引擎全局指针和 `GUObjectArray`。
+- 修复新版刷物崩溃：背包组件由旧 `0xEF8` 修正为 `InventoryContainer 0xF30`。
+- 修复人物组件定位：`SurvivalComponent` 由旧 `0xE88` 修正为 `0xEC0`。
+- 已实测普通物品刷入背包及三种生物生成；详细范围见验证记录。
 - 物品库由 328 增至 **329**，新增 **新月角饰**（`Crescent Horns` / `Equipment_Horns6`）。
 - 兼容短弓行名变化：`Weapon_BronzeShortBow → Weapon_Bronzeshortbow`。
 - 生物枚举由 27 增至 **29**，包含 `BP_GuardianStatue` 和 `BP_GuardianStatue_Boss`。
@@ -54,11 +57,16 @@
 
 ## 下载
 
-GitHub 直链（文件推送后生效）：
+**v1.2.1 安装包直链：**
 
-https://raw.githubusercontent.com/qinchuanzhang8-sketch/WickedIslandTrainer/main/荒岛修改器_WickedIsland_v1.2.0.zip
+https://raw.githubusercontent.com/qinchuanzhang8-sketch/WickedIslandTrainer/main/荒岛修改器_WickedIsland_v1.2.1.zip
 
-也可点击仓库中的最新版压缩包，再选 **Download**。
+**完整仓库源码 ZIP 直链：**
+
+https://github.com/qinchuanzhang8-sketch/WickedIslandTrainer/archive/refs/heads/main.zip
+
+安装包解压到 `WickedIsland\Binaries\Win64\`，然后用“启动游戏（带修改器）.exe”启动。
+源码范围与原始 C++ 工程缺失情况见 [SOURCE_NOTES.md](SOURCE_NOTES.md)。
 
 ## 注意事项
 

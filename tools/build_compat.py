@@ -59,6 +59,15 @@ def main():
             f"{patch['name']} {old_rva:#x} -> {new_rva:#x}",
         )
 
+    for patch in profile.get("code_patches", []):
+        patched = replace_exact(
+            patched,
+            bytes.fromhex(patch["old_hex"]),
+            bytes.fromhex(patch["new_hex"]),
+            patch["expected_sites"],
+            patch["name"],
+        )
+
     trainer_version = profile["trainer_version"].encode("ascii")
     patched = replace_exact(patched, b"1.1.0", trainer_version, 2, "UI version")
     patched = replace_exact(patched, b"1.0.0", trainer_version, 1, "Log version")

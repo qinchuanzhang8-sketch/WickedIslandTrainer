@@ -14,14 +14,14 @@ python -I tools/build_compat.py compat/26.11.22.json /path/to/original/v1.1.0/wi
 ## 构建用户 ZIP
 
 ```bash
-python -I tools/build_package.py build/wickedmod.dll /path/to/WickedLauncher.exe "荒岛修改器_WickedIsland_v1.2.0.zip"
+python -I tools/build_package.py build/wickedmod.dll /path/to/WickedLauncher.exe "荒岛修改器_WickedIsland_v1.2.1.zip"
 ```
 
 只打包 7 个用户文件，校验物品数量、默认锁定设置、ZIP CRC 和文件名，排除本机日志与 `.new` 临时文件。
 
 ## 导出游戏物品表
 
-先启动游戏和 v1.2.0，等日志出现 `[db] built 329 items`，然后使用 64 位 Python：
+先启动游戏和 v1.2.1，等日志出现 `[db] built 329 items`，然后使用 64 位 Python：
 
 ```bash
 python -I tools/dump_dt_items.py data/cn_items.json build/new_dt_items.json
@@ -40,3 +40,17 @@ python -m pip install -r tools/requirements.txt
 ```
 
 每次更新必须记录匹配证据，不能仅按文件大小或地址差猜偏移。
+
+## 角色组件与属性分析
+
+```bash
+python -I tools/inspect_player_cdo.py build/player_cdo.json
+python -I tools/inspect_class_properties.py 0x<class-address> --child-offset 0x50
+python -I tools/inspect_player_components.py build/player_components.json
+```
+
+- `inspect_player_cdo.py`：扫描 `BP_Character_Player_C`、组件模板和 `TryAddItemNoEvent`。
+- `inspect_class_properties.py`：读取 `FProperty` 链；名称在属性 `+0x20`、下一项在 `+0x18`、实例偏移在 `+0x44`。
+- `inspect_player_components.py`：有活动玩家时核对真实组件指针、名称和类。
+
+源码范围说明见仓库根目录 `SOURCE_NOTES.md`。

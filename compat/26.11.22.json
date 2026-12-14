@@ -1,6 +1,6 @@
 {
   "game_version": "26.11.22",
-  "trainer_version": "1.2.0",
+  "trainer_version": "1.2.1",
   "engine": "UE 5.6.1 (CL-44394996)",
   "game_sha256": "b179df48cc45202696b0b75c1b2010dc3b12249902edc0db4ede5420e5b41ca9",
   "source_dll_sha256": "3db6ee9212be653957a1ba7c503c2bf4cd148901a0f8019b854b215a3fff02ea",
@@ -39,6 +39,22 @@
       "new_rva": "0x9ec9cd0",
       "expected_sites": 7,
       "validation": "Two independently matched object-array walkers resolve the same new address; count field at +0x14 agrees."
+    }
+  ],
+  "code_patches": [
+    {
+      "name": "InventoryContainer property offset",
+      "old_hex": "48 81 c1 f8 0e 00 00",
+      "new_hex": "48 81 c1 30 0f 00 00",
+      "expected_sites": 1,
+      "validation": "BP_Character_Player_C FProperty InventoryContainer has Offset_Internal 3888 (0xF30); RadialForce occupies the old 0xEF8. TryAddItemNoEvent belongs to BP_ContainerComponent_C."
+    },
+    {
+      "name": "SurvivalComponent property offset",
+      "old_hex": "48 81 c1 88 0e 00 00",
+      "new_hex": "48 81 c1 c0 0e 00 00",
+      "expected_sites": 2,
+      "validation": "BP_Character_Player_C FProperty SurvivalComponent has Offset_Internal 3776 (0xEC0); both player-component lookup instructions patched without touching same-valued stack offsets."
     }
   ]
 }
