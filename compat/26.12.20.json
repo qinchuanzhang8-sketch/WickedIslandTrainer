@@ -1,0 +1,152 @@
+{
+  "game_version": "26.12.20",
+  "trainer_version": "1.2.4",
+  "engine": "UE 5.8.4 (CL-58902052)",
+  "game_sha256": "d586ab7375f1eef38c5e8c9fc2893d78415084399df178a6ce1acbd9fab1ee8",
+  "source_dll_sha256": "3db6ee9212be653957a1ba7c503c2bf4cd148901a0f8019b854b215a3fff02ea",
+  "patches": [
+    {
+      "name": "UObject::ProcessEvent",
+      "old_rva": "0x1619690",
+      "new_rva": "0x167fae0",
+      "expected_sites": 1,
+      "validation": "Runtime verified: virtual slot +0x250, called successfully for every BP function call (items, creatures, stats)."
+    },
+    {
+      "name": "UObject::FindFunctionChecked",
+      "old_rva": "0x16159b0",
+      "new_rva": "0x167af60",
+      "expected_sites": 9,
+      "validation": "Runtime verified by resolving BP function names from GObjects classes."
+    },
+    {
+      "name": "FName::ToString",
+      "old_rva": "0x13fadb0",
+      "new_rva": "0x14baf90",
+      "expected_sites": 1,
+      "validation": "Not used as-is: UE 5.8 changes ToString to replace the FString (new heap block) instead of filling a caller buffer. Trainer calls are redirected to a custom shim section `.wifx` that resolves names straight from FNamePool (RVA 0xA791DC0)."
+    },
+    {
+      "name": "Engine global pointer (GWorld)",
+      "old_rva": "0x9dfe610",
+      "new_rva": "0xa8e29f0",
+      "expected_sites": 6,
+      "validation": "Runtime verified: world instance named 'MainMenu2' in menu, 'MageIsland' in game, class World."
+    },
+    {
+      "name": "GUObjectArray",
+      "old_rva": "0xa0bb550",
+      "new_rva": "0xa85fdc0",
+      "expected_sites": 7,
+      "validation": "Runtime verified. FChunkedFixedUObjectArray layout in 5.8: Objects+0x00, NumElements+0x08, NumChunks+0x10; FUObjectItem object pointer at item+0x08, stride 0x18."
+    }
+  ],
+  "code_patches": [
+    {
+      "name": "InventoryContainer property offset",
+      "old_hex": "48 81 c1 f8 0e 00 00",
+      "new_hex": "48 81 c1 60 0f 00 00",
+      "expected_sites": 1,
+      "validation": "BP_Character_Player_C FProperty InventoryContainer Offset_Internal = 0xF60 in 5.8 (was 0xF30)."
+    },
+    {
+      "name": "SurvivalComponent property offset",
+      "old_hex": "48 81 c1 88 0e 00 00",
+      "new_hex": "48 81 c1 f0 0e 00 00",
+      "expected_sites": 2,
+      "validation": "FProperty SurvivalComponent Offset_Internal = 0xEF0 in 5.8 (was 0xEC0)."
+    },
+    {
+      "name": "UClass::ClassDefaultObject offset",
+      "rva": "0x2ba88",
+      "old_hex": "10 01 00 00",
+      "new_hex": "18 01 00 00",
+      "expected_sites": 1,
+      "validation": "UClass CDO moved from +0x110 to +0x118. One accessor at 0x2ba80 with 8 call sites; patching the displacement fixes class-default-object lookups used by item/creature databases."
+    },
+    {
+      "name": "Player attribute offsets (16 properties)",
+      "map": {
+        "0xAC8": "0xAE8",
+        "0xAC0": "0xAE0",
+        "0x6E8": "0x708",
+        "0x6F0": "0x710",
+        "0x6F8": "0x718",
+        "0xAB8": "0xAD8",
+        "0x1320": "0x1388",
+        "0x1328": "0x1390",
+        "0x1330": "0x1398",
+        "0x1338": "0x13A0",
+        "0x1340": "0x13A8",
+        "0x1348": "0x13B0",
+        "0x1350": "0x13B8",
+        "0x1358": "0x13C0",
+        "0x11B8": "0x1220",
+        "0x11C0": "0x1228"
+      },
+      "expected_sites": 42,
+      "validation": "Names resolved from BP_Character_Player_C live FProperty table: Health/MaxHealth, Energy/MaxEnergy(+Regen), Hunger/MaxHunger(+Consumption), Thirst/MaxThirst(+Consumption), Weight/MaxWeight, Oxygen/MaxOxygen, HealthRegeneration. All are 8-byte doubles and verified live at runtime (Health 136/136, Energy 115/115, Weight 39.5/310)."
+    }
+  ],
+  "notes": [
+    "UE 5.8.4 把生存数值搬进了 BP_AttributesComponent_C（pawn+0x6F0）。组件内属性数组：BaseAttributes 0xC8、PlayerAttributes 0xD8、EquipmentAttributes 0xE8、EffectAttributes 0xF8、SelectedItemAttributes 0x108、CalculatedAttributes 0x118、SmartCalculatedAttributes 0x158。TArray 头 {Data+0x00, Num+0x08, Max+0x0C}，元素步长 0x18，元素布局 {FName Name 8B; float Value +0x08; 4B pad}。值是 float，不是 double。",
+    "面板过去读写的旧 pawn 字段（0xAE0/0xAE8/0x708/0x710/0x1388/0x1390/0x13A0/0x13A8/0x1220/0x1228）仍然存在且是 double，但游戏逻辑再也不会更新它们，所以锁定、上限、滑块全部无效。真值：BaseAttributes[0]=MaxHealth、[1]=MaxEnergy、[20]=Level、[22]=Base.Hunger、[23]=InventorySlots、[5]=MaxWeight。",
+    "26.12.20 完全没有 Thirst / Water / Oxygen 属性（全属性表扫描零命中）。HUD 左下只有饱腹感（=Hunger）与已休息（=Base.Sleep）。旧版面板的「水分」「氧气」两行因此只能是空行。",
+    "v1.2.2 崩溃根因：mod 自身每帧函数 RVA 0x1FD10 在 0x20023 处调用 ProcessEvent(GE_CDO, ApplyGameplayEffect, Effect_WellRested)，参数是按 5.6 布局构造的 0x200 字节 FGameplayEffectSpec；5.8 从中读到 -1 索引，BP 虚拟机解引用即 AV（栈恒为 +0x15B9723 一带）。v1.2.3 起把 0x20023 改成直接跳到 0x20153，跳过整个 GE 应用段，所有写入改为纯内存写。",
+    "物品刷取、29 种生物生成、329 项物品库在 v1.2.2 起即可用；跳过 0x20023 后背包写入也不再延迟崩溃。"
+  ],
+  "runtime_sync": {
+    "purpose": "把旧 pawn double 字段与组件真值双向桥接，让现有面板既能显示真值也能真正写入。",
+    "section": ".wifx",
+    "section_rva": "0x11b000",
+    "section_size": "0x400",
+    "code_rva": "0x11b1c0",
+    "code_size": 175,
+    "table_rva": "0x11b2c0",
+    "last_value_rva": "0x11b2e0",
+    "patch_site": {
+      "rva": "0x20457",
+      "original": "call 0x87C98（每帧函数尾部的收尾调用）",
+      "patched": "E8 rel32 -> 0x11b1c0",
+      "semantics": "shellcode 先 sub rsp,8 / call 0x87C98 / add rsp,8 保持原语义与栈对齐，然后执行同步循环。"
+    },
+    "pairs": [
+      {
+        "index": 22,
+        "component_offset": "0x218",
+        "attribute": "Base.Hunger",
+        "pawn_field": "0x1388"
+      },
+      {
+        "index": 0,
+        "component_offset": "0x008",
+        "attribute": "Base.MaxHealth",
+        "pawn_field": "0xAE0"
+      },
+      {
+        "index": 1,
+        "component_offset": "0x020",
+        "attribute": "Base.MaxEnergy",
+        "pawn_field": "0x710"
+      }
+    ],
+    "logic": [
+      "last[i] == 0：首次运行，把组件真值写入 pawn 字段（面板立刻显示真值），并记录 last[i]。",
+      "pawn 字段 != last[i]：判定为面板/用户改动，把 pawn 的 double 截成 float 写回组件数组元素，更新 last[i]。",
+      "否则：组件真值 -> pawn 字段（跟随游戏消耗/回复变化）。",
+      "写入 float 元素即写入游戏真正读取的位置，因此锁定（每帧写回上限值）与上限修改都真正生效。"
+    ],
+    "verified": [
+      "饱食：组件 Base[22]=33 -> 面板/HUD 一致；外部写 0x1388=60 -> 组件 60 -> HUD 显示 59 并开始正常衰减。",
+      "生命上限：写 0xAE0=200 -> 组件 Base[0]=200 -> HUD 立刻 183/200。",
+      "体力上限：Base[1]=235 -> shadow 0x710=235，HUD 250/250。",
+      "连续运行 5 分钟无崩溃，面板与物品库正常。"
+    ]
+  },
+  "known_issues": [
+    "「水分」「氧气」两行没有对应属性，显示为固定值，属空行。",
+    "人物数据页的滑块是旧版 UI，拖动结果不回写；改数值请用「锁」复选框或设置页输入框（锁通道已接真值）。",
+    "「已休息」真值在 pawn+0x13B8（double，实测 78.68，与 HUD 同步下降），v1.2.4 尚未接到面板。",
+    "上限写入后 CalculatedAttributes 需要蓝图事件触发才重算，面板与 HUD 会先看到新上限，部分派生值滞后。"
+  ]
+}

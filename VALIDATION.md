@@ -62,3 +62,63 @@ Insert 菜单实际打开并关闭。ZIP 通过 CRC、UTF-8 文件名和 DLL 哈
 - 已验证三种生物生成；没有逐一验证全部 29 种生物。
 - 新月角饰的真实行、英文名、描述和中文映射已核验，但未单独记录一次它的刷取日志。
 - 人物组件地址及锁定设置已核对；本记录不宣称所有人物滑块和锁定组合都逐项覆盖。
+
+
+---
+
+# v1.2.4 / 26.12.20 验证记录
+
+更新时间：2026-12-22。游戏 `WickedIsland-Win64-Shipping.exe` SHA-256
+`d586ab7375f1eef38c5e8c9fc2893d78415084399df178a6ce1acbd9fab1ee8`，`++UE5+Release-5.8-CL-58902052`。
+v1.2.4 兼容 DLL SHA-256 `8103e34d474cbd0c2370554d411f281062414862b4aaf5b10cfddc7818727b702`，1,128,448 字节。
+
+## 引擎兼容（运行时验证）
+
+- `UObject::ProcessEvent` = `0x167FAE0`（虚表槽 `+0x250`）
+- `UObject::FindFunctionChecked` = `0x167AF60`
+- `FName::ToString` = `0x14BAF90`，**不直接调用**：5.8 语义改为替换 `FString`，原调用方缓冲区不再被填充。改用自写 shim。
+- `GWorld` = `0xA8E29F0`；`GUObjectArray` = `0xA85FDC0`；`FNamePool` = `0xA791DC0`
+- `UClass::ClassDefaultObject`：`+0x110 → +0x118`
+
+## 崩溃修复
+
+v1.2.2 的崩溃栈恒定在 `+0x15B9723` 一带，minidump 显示 `mov ecx,[rax+0xC]`、`rax=-1`。
+定位到 mod 自身每帧函数 `0x1FD10` 在 `0x20023` 处调用
+`ProcessEvent(GE_CDO, ApplyGameplayEffect, Effect_WellRested)`，参数按 5.6 的
+`FGameplayEffectSpec` 布局构造；5.8 从中读到 -1 索引导致 AV。
+v1.2.3 起把 `0x20023` 改为直接跳到 `0x20153`，跳过整个 GE 应用段。
+实测 v1.2.3 / v1.2.4 均连续运行 11 分钟与 5 分钟以上无崩溃。
+
+## 属性真值定位
+
+`pawn+0x6F0 == BP_AttributesComponent_C`（两次独立进程实测指针完全一致）。
+组件属性数组：`BaseAttributes 0xC8`、`PlayerAttributes 0xD8`、`EquipmentAttributes 0xE8`、
+`EffectAttributes 0xF8`、`SelectedItemAttributes 0x108`、`CalculatedAttributes 0x118`、
+`SmartCalculatedAttributes 0x158`。TArray 头 `{Data+0x00, Num+0x08, Max+0x0C}`，
+元素步长 `0x18`，元素 `{FName Name 8B; float Value +0x08; 4B pad}`。
+
+`BaseAttributes` 有效项：[0] MaxHealth、[1] MaxEnergy、[2] Damage、[5] MaxWeight、
+[20] Level、[21] HarvestRate、**[22] Base.Hunger**、[23] InventorySlots。
+`[22]` 连续 4 次采样均为 `EasyRPG.Attributes.Base.Hunger`，索引稳定，值随时间下降。
+
+旧 pawn 字段（`0xAE0/0xAE8/0x708/0x710/0x1388/0x1390/0x13A0/0x13A8/0x1220/0x1228`）
+全部是 double 且恒为默认值，游戏不再更新——这就是"锁没用、上限没用、滑块没用"的根因。
+例外：`pawn+0x13B8` 是真实「已休息」值（实测 78.68，与 HUD 81 同步下降），v1.2.4 尚未接入面板。
+
+26.12.20 **没有** Thirst / Water / Oxygen 属性（全属性表扫描零命中），HUD 只有饱腹感与已休息。
+
+## 双向同步器实测
+
+- 首次运行：`Base[22]=31/33` → `pawn+0x1388` 被写成同值 → 每帧快照 `0x10A118` 同步 → 面板显示真值。
+- 外部写 `pawn+0x1388 = 60`：组件 `Base[22]` 变为 `60.0`，3 秒后为 `59.0`（游戏开始消耗），
+  HUD 截图确认「饱腹感 59/100」。
+- 外部写 `pawn+0xAE0 = 200`：组件 `Base[0]` 变为 `200.0` 并稳定，HUD 截图确认「生命 183/200」。
+- `Base[1]=235` → shadow `0x710=235`，HUD 确认「体力 250/250」。
+- 物品库 329 项、Insert 呼出面板正常。
+
+## 尚未完成
+
+1. 面板滑块的拖动结果不回写（旧版 UI 问题），改值需用锁复选框或设置页输入框。
+2. 「已休息」未接入面板。
+3. `CalculatedAttributes` 在上限写入后需蓝图事件触发才重算，部分派生值滞后。
+4. 未能在 26.11.22 环境下对比滑块历史行为。

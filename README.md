@@ -1,24 +1,35 @@
-# 荒岛修改器 — WickedIslandTrainer v1.2.1
+# 荒岛修改器 — WickedIslandTrainer v1.2.4
 
-适配：**Wicked Island 26.11.22（UE 5.6.1 / CL-44394996）**。
+适配：**Wicked Island 26.12.20（UE 5.8.4 / CL-58902052）**。上一版 v1.2.1 对应 26.11.22（UE 5.6.1）。
 
 中文内置修改器：**329 件物品全中文翻译**、分类筛选并直接刷入背包；可修改人物数据
 （含疲劳/休息与饱腹系统）；可生成 **29 种生物**。进入游戏后按 **Insert** 呼出菜单。
 
-> 不要与旧版游戏混用。旧版 v1.1.0 对应 26.06.26，本版对应 26.11.22。
+> 不要与旧版游戏混用。v1.1.0 对应 26.06.26，v1.2.1 对应 26.11.22，本版对应 26.12.20。
 
-## 本版更新
+## 本版更新（v1.2.2 → v1.2.4，适配 26.12.20 / UE 5.8.4）
 
-- 更新新版 `ProcessEvent`、对象查找、`FName::ToString`、引擎全局指针和 `GUObjectArray`。
-- 修复新版刷物崩溃：背包组件由旧 `0xEF8` 修正为 `InventoryContainer 0xF30`。
-- 修复人物组件定位：`SurvivalComponent` 由旧 `0xE88` 修正为 `0xEC0`。
-- 已实测普通物品刷入背包及三种生物生成；详细范围见验证记录。
-- 物品库由 328 增至 **329**，新增 **新月角饰**（`Crescent Horns` / `Equipment_Horns6`）。
-- 兼容短弓行名变化：`Weapon_BronzeShortBow → Weapon_Bronzeshortbow`。
-- 生物枚举由 27 增至 **29**，包含 `BP_GuardianStatue` 和 `BP_GuardianStatue_Boss`。
-- 仓库新增可复现兼容配置、构建脚本和只读物品表导出工具，不再只保存成品 ZIP。
+- 重新定位 5.8.4 引擎地址：`ProcessEvent` `0x167FAE0`、`FindFunctionChecked` `0x167AF60`、
+  `GWorld` `0xA8E29F0`、`GUObjectArray` `0xA85FDC0`、`FNamePool` `0xA791DC0`。
+- `FName::ToString` 在 5.8 改为整体替换 `FString`，原调用约定失效。改用自写 shim（新节 `.wifx`）
+  直接从 `FNamePool` 解析名字，物品库 329 项与 29 种生物恢复。
+- `UClass::ClassDefaultObject` 由 `+0x110` 移至 `+0x118`，修正访问器后类默认对象查找恢复。
+- **修复人物属性页崩溃**：每帧函数在 `0x20023` 处用 5.6 布局构造 `FGameplayEffectSpec` 去应用
+  `Effect_WellRested`，5.8 下产生 -1 索引使 BP 虚拟机解引用崩溃。改为跳过该段、全部走纯内存写。
+  此前"点一下属性页一两分钟必崩"的现象消失。
+- **修复属性读写全部不生效**：5.8 把生存数值搬进 `BP_AttributesComponent_C`（`pawn+0x6F0`）的
+  `BaseAttributes` 数组（元素步长 `0x18`，值是 float），而面板仍在读写旧 pawn 字段
+  （`0xAE0/0xAE8/0x1388/0x710` 等）——那些字段已恒为默认值、不再被游戏更新。
+  新增每帧双向同步器（`.wifx`，`0x11B1C0`），首次把组件真值刷到面板、之后把面板改动写回组件，
+  锁定与上限因此真正生效。
+- 实测：饱食真值 33 → 面板与 HUD 一致；改 60 → HUD 显示 59 并正常衰减；
+  生命上限改 200 → HUD 立刻 `183/200`；连续运行 5 分钟无崩溃。
 
-验证范围及尚未完成的交互项目见 [VALIDATION.md](VALIDATION.md)。未完成项目不会标记为通过。
+**已知限制**（详见 [VALIDATION.md](VALIDATION.md)）：
+
+- 26.12.20 没有口渴 / 氧气机制，面板「水分」「氧气」两行为空行。
+- 人物数据页的滑块是旧版 UI，拖动不回写；请用「锁」复选框或设置页输入框改值。
+- 「已休息」真值位于 `pawn+0x13B8`，本版尚未接到面板。
 
 ## 功能一览
 
@@ -38,7 +49,7 @@
 
 ### 三、人物数据（实时修改与锁定）
 
-- 生命 / 体力 / 饱食 / 水分 / 氧气：滑块修改、一键回满、持续锁定。
+- 生命 / 体力 / 饱食 / 水分 / 氧气：一键回满、持续锁定（26.12.20 下水分、氧气为空行，见上）。
 - 疲劳值：0 = 精力充沛，100 = 极度困倦；可清零、清除疲惫状态、保持精力充沛。
 - 最大生命值 / 最大能量 / 最大饱腹 / 最大水分 / 最大氧气。
 - 饱腹与水分消耗速度（0 = 不消耗），生命与能量回复速度。
@@ -57,9 +68,9 @@
 
 ## 下载
 
-**v1.2.1 安装包直链：**
+**v1.2.4 安装包直链：**
 
-https://raw.githubusercontent.com/qinchuanzhang8-sketch/WickedIslandTrainer/main/荒岛修改器_WickedIsland_v1.2.1.zip
+https://raw.githubusercontent.com/qinchuanzhang8-sketch/WickedIslandTrainer/main/荒岛修改器_WickedIsland_v1.2.4.zip
 
 **完整仓库源码 ZIP 直链：**
 
@@ -78,7 +89,8 @@ https://github.com/qinchuanzhang8-sketch/WickedIslandTrainer/archive/refs/heads/
 
 ## 从源码/兼容配置构建
 
-见 [tools/README.md](tools/README.md) 和 [compat/26.11.22.json](compat/26.11.22.json)。
+见 [tools/README.md](tools/README.md)、[tools/5.8/README.md](tools/5.8/README.md) 和
+[compat/26.12.20.json](compat/26.12.20.json)（26.11.22 见 [compat/26.11.22.json](compat/26.11.22.json)）。
 构建脚本会校验游戏与旧 DLL 的 SHA-256，不允许在未知版本上静默套用偏移。
 
 ## 支持作者
